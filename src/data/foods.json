@@ -1,0 +1,315 @@
+[
+  {
+    "name": "Chicken Breast",
+    "category": "protein",
+    "calories": 165,
+    "tags": [
+      "lean",
+      "low-saturated-fat",
+      "kidney-friendly",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Salmon Fillet",
+    "category": "protein",
+    "calories": 208,
+    "tags": [
+      "omega-3",
+      "low-sodium",
+      "heart-healthy",
+      "diabetes-friendly",
+      "kidney-limit"
+    ],
+    "image": "https://images.unsplash.com/photo-1599084993091-1ca0c019882d?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Tofu (Firm)",
+    "category": "protein",
+    "calories": 120,
+    "tags": [
+      "plant-protein",
+      "low-potassium",
+      "kidney-friendly",
+      "heart-healthy",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Eggs (Boiled)",
+    "category": "protein",
+    "calories": 155,
+    "tags": [
+      "lean",
+      "kidney-friendly",
+      "heart-healthy",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Turkey Breast",
+    "category": "protein",
+    "calories": 135,
+    "tags": [
+      "lean",
+      "low-fat",
+      "kidney-friendly",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Greek Yogurt",
+    "category": "protein",
+    "calories": 100,
+    "tags": [
+      "probiotic",
+      "low-fat",
+      "kidney-limit",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a029177b?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Lentils",
+    "category": "protein",
+    "calories": 116,
+    "tags": [
+      "plant-protein",
+      "fiber",
+      "diabetes-friendly",
+      "heart-healthy",
+      "high-potassium"
+    ],
+    "image": "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "White Fish (Cod)",
+    "category": "protein",
+    "calories": 82,
+    "tags": [
+      "lean",
+      "low-calorie",
+      "kidney-friendly",
+      "heart-healthy",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1535025639604-9a8043f6c2d4?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Shrimp",
+    "category": "protein",
+    "calories": 99,
+    "tags": [
+      "lean",
+      "kidney-friendly",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Cottage Cheese",
+    "category": "protein",
+    "calories": 98,
+    "tags": [
+      "high-protein",
+      "kidney-limit",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1568478550-620ee441b431?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Rolled Oats",
+    "category": "carb",
+    "calories": 150,
+    "tags": [
+      "complex-carb",
+      "fiber",
+      "heart-healthy",
+      "diabetes-friendly",
+      "kidney-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1517093724532-a54832c3f8e5?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Quinoa",
+    "category": "carb",
+    "calories": 120,
+    "tags": [
+      "complex-carb",
+      "protein-rich",
+      "diabetes-friendly",
+      "heart-healthy",
+      "high-potassium"
+    ],
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Brown Rice",
+    "category": "carb",
+    "calories": 215,
+    "tags": [
+      "whole-grain",
+      "diabetes-friendly",
+      "kidney-limit"
+    ],
+    "image": "https://images.unsplash.com/photo-1596560548464-f010549b8416?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Basmati Rice",
+    "category": "carb",
+    "calories": 205,
+    "tags": [
+      "simple-carb",
+      "kidney-friendly",
+      "high-glycemic"
+    ],
+    "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Sweet Potato",
+    "category": "carb",
+    "calories": 86,
+    "tags": [
+      "complex-carb",
+      "high-potassium",
+      "diabetes-friendly",
+      "heart-healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1596097635121-14b63b7a0c19?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Whole Wheat Bread",
+    "category": "carb",
+    "calories": 247,
+    "tags": [
+      "complex-carb",
+      "fiber",
+      "diabetes-friendly",
+      "kidney-limit"
+    ],
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Broccoli",
+    "category": "veg",
+    "calories": 35,
+    "tags": [
+      "cruciferous",
+      "diabetes-friendly",
+      "heart-healthy",
+      "kidney-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1583663848850-46af132dc08e?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Fresh Spinach",
+    "category": "veg",
+    "calories": 23,
+    "tags": [
+      "leafy-green",
+      "high-potassium",
+      "diabetes-friendly",
+      "heart-healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Carrots",
+    "category": "veg",
+    "calories": 41,
+    "tags": [
+      "root-veg",
+      "kidney-friendly",
+      "diabetes-friendly",
+      "low-potassium"
+    ],
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Red Bell Peppers",
+    "category": "veg",
+    "calories": 31,
+    "tags": [
+      "low-potassium",
+      "kidney-friendly",
+      "diabetes-friendly",
+      "heart-healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1563565375-f3fdf5d2e374?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Asparagus",
+    "category": "veg",
+    "calories": 20,
+    "tags": [
+      "low-carb",
+      "diabetes-friendly",
+      "heart-healthy",
+      "kidney-limit"
+    ],
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Zucchini",
+    "category": "veg",
+    "calories": 17,
+    "tags": [
+      "low-carb",
+      "kidney-friendly",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1590412200988-cb9431456d31?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Avocado",
+    "category": "fat",
+    "calories": 160,
+    "tags": [
+      "healthy-fat",
+      "high-potassium",
+      "heart-healthy",
+      "diabetes-friendly"
+    ],
+    "image": "https://images.unsplash.com/photo-1601039641847-7857b994d704?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Olive Oil",
+    "category": "fat",
+    "calories": 119,
+    "tags": [
+      "healthy-fat",
+      "kidney-friendly",
+      "diabetes-friendly",
+      "heart-healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Almonds",
+    "category": "fat",
+    "calories": 579,
+    "tags": [
+      "nut",
+      "heart-healthy",
+      "diabetes-friendly",
+      "high-phosphorus"
+    ],
+    "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "name": "Walnuts",
+    "category": "fat",
+    "calories": 654,
+    "tags": [
+      "omega-3",
+      "heart-healthy",
+      "diabetes-friendly",
+      "high-phosphorus"
+    ],
+    "image": "https://images.unsplash.com/photo-1549445106-9571e2777176?auto=format&fit=crop&w=500&q=80"
+  }
+]
