@@ -24,7 +24,7 @@ export default function PCOS() {
       <DiseasePage
         slug="pcos"
         title="PCOS"
-        heroImage=""
+        heroImage="/pcos_hero.png"
         quickTips={[
           "Prioritize low-glycemic carbs and fibre",
           "Focus on resistance training to improve insulin sensitivity",

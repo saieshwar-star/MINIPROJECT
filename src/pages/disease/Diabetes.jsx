@@ -24,7 +24,7 @@ export default function Diabetes() {
       <DiseasePage
         slug="diabetes"
         title="Diabetes"
-        heroImage=""
+        heroImage="/diabetes_hero.png"
         quickTips={[
           "Prefer low-GI carbohydrates (brown rice, oats, quinoa)",
           "Small frequent meals may help manage blood sugar",

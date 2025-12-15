@@ -24,7 +24,7 @@ export default function Cardiac() {
       <DiseasePage
         slug="cardiac"
         title="Cardiac"
-        heroImage=""
+        heroImage="/cardiac_hero.png"
         quickTips={[
           "Low-saturated-fat diet, follow clinical guidance",
           "Prefer moderate-intensity aerobic activity",

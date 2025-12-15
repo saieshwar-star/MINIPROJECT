@@ -127,6 +127,32 @@ function shuffleArray(array) {
   return array;
 }
 
+function generateDishDetails(protein, carb, veg, fat) {
+  const p = protein?.name || "Protein";
+  const c = carb?.name || "Grain";
+  const v = veg?.name || "Vegetable";
+  const f = fat?.name || "Fat";
+
+  const methods = ["Grilled", "Baked", "Roasted", "Steamed", "Pan-Seared", "Herb-Crusted", "Slow-Cooked"];
+  const method = methods[Math.floor(Math.random() * methods.length)];
+
+  const styles = ["Bowl", "Plate", "Salad", "Stir-Fry", "Medley"];
+  const style = styles[Math.floor(Math.random() * styles.length)];
+
+  // Simple grammar to make it sound fancy
+  const dishName = `${method} ${p} ${style} with ${c}`;
+
+  const descriptions = [
+    `A balanced ${style.toLowerCase()} featuring tender ${method.toLowerCase()} ${p}, served over fluffy ${c} with a side of fresh ${v}, finished with a touch of ${f}.`,
+    `Enjoy this nutrient-packed ${method.toLowerCase()} ${p}, paired perfectly with ${c} and crisp ${v}, accented with ${f} for satiety.`,
+    `A delicious combination of ${p} and ${c}, accompanied by ${v} and healthy fats from ${f}.`,
+    `Fuel your day with this ${method.toLowerCase()} ${p} and ${v} ${style.toLowerCase()}, served with ${c}.`
+  ];
+  const description = descriptions[Math.floor(Math.random() * descriptions.length)];
+
+  return { dishName, description };
+}
+
 export function planMeals({ disease, user = {}, mealCount = 3, allowedIngredients = [] } = {}) {
   const tdee = calcTDEE(user);
 
@@ -206,10 +232,13 @@ export function planMeals({ disease, user = {}, mealCount = 3, allowedIngredient
 
     const items = [protein?.name, carb?.name, veg?.name, fat?.name].filter(Boolean);
     const mealCalories = baseMealCal + (i < remainder ? 1 : 0);
+    const { dishName, description } = generateDishDetails(protein, carb, veg, fat);
 
     meals.push({
       title: i === 0 ? "Breakfast" : i === 1 ? "Lunch" : i === 2 ? "Dinner" : `Meal ${i + 1}`,
       items,
+      dishName,
+      description,
       calories: mealCalories,
     });
   }

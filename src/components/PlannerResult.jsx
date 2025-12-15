@@ -48,11 +48,21 @@ export default function PlannerResult({ plan }) {
           <div className="space-y-3">
             {plan.meals.map((m, idx) => (
               <div key={idx} className="p-4 rounded-xl bg-slate-800/30 border border-slate-700/30 hover:bg-slate-800/50 transition-colors">
-                <div className="flex justify-between items-start mb-1">
-                  <div className="font-semibold text-cyan-50">{m.title}</div>
+                <div className="flex justify-between items-start mb-2">
+                  <div className="font-semibold text-cyan-50 opacity-70 text-xs uppercase tracking-wider">{m.title}</div>
                   <div className="text-xs font-mono text-cyan-400 bg-cyan-900/20 px-2 py-0.5 rounded">{m.calories} kcal</div>
                 </div>
-                <div className="text-sm text-slate-400 leading-snug">{m.items.join(" • ")}</div>
+
+                {/* New Dish Name & Description */}
+                <div className="mb-3">
+                  <div className="text-lg font-bold text-white mb-1">{m.dishName}</div>
+                  <div className="text-sm text-slate-300 leading-relaxed italic opacity-90">{m.description}</div>
+                </div>
+
+                <div className="text-xs text-slate-500 font-mono border-t border-slate-700/50 pt-2 flex flex-wrap gap-2">
+                  <span className="uppercase tracking-wide opacity-50">Ingredients:</span>
+                  {m.items.join(" • ")}
+                </div>
               </div>
             ))}
           </div>

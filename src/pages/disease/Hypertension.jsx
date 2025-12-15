@@ -24,7 +24,7 @@ export default function Hypertension() {
       <DiseasePage
         slug="hypertension"
         title="Hypertension"
-        heroImage=""
+        heroImage="/hypertension_hero.png"
         quickTips={[
           "Reduce sodium; prefer whole foods over processed",
           "Increase potassium-rich foods if advised",

@@ -24,7 +24,7 @@ export default function Kidney() {
       <DiseasePage
         slug="kidney"
         title="Kidney"
-        heroImage=""
+        heroImage="/kidney_hero.png"
         quickTips={[
           "Monitor potassium & phosphorus in meals",
           "Prioritize high-quality protein in controlled amounts",
