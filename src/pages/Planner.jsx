@@ -11,6 +11,7 @@ export default function Planner() {
     const [loading, setLoading] = useState(false);
     const [plan, setPlan] = useState(null);
     const [goal, setGoal] = useState("maintenance");
+    const [workoutDays, setWorkoutDays] = useState(3);
 
     // User Stats State
     const [formData, setFormData] = useState({
@@ -41,7 +42,7 @@ export default function Planner() {
             goal,
             mealCount: 3
         });
-        const workout = planWorkout({ disease: "none", equipment: [], focus: "full_body" });
+        const workout = planWorkout({ disease: "none", equipment: [], focus: "full_body", daysCount: workoutDays });
 
         setPlan({ ...meals, workout });
         try { localStorage.setItem("myfit_last_plan", JSON.stringify({ tdee: meals.tdee, meals: meals.meals })); } catch (_) { }
@@ -164,6 +165,28 @@ export default function Planner() {
                                     <option value="1.9">Super active (Very hard exercise & physical job)</option>
                                 </select>
                             </div>
+                        </div>
+                    </div>
+
+                    {/* Workout Days Selection */}
+                    <div className="mb-8">
+                        <h2 className="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                            <Activity className="w-5 h-5 text-purple-400" /> 3. Select Workout Frequency
+                        </h2>
+                        <div className="grid grid-cols-3 gap-4">
+                            {[3, 4, 6].map((days) => (
+                                <button
+                                    key={days}
+                                    onClick={() => setWorkoutDays(days)}
+                                    className={`p-4 rounded-xl border-2 transition-all duration-300 text-center relative overflow-hidden group ${workoutDays === days
+                                        ? 'bg-purple-500/20 border-purple-500 text-white'
+                                        : 'bg-slate-800/30 border-transparent hover:border-slate-600 text-slate-400'
+                                        }`}
+                                >
+                                    <span className="font-bold relative z-10">{days} Days / Week</span>
+                                    {workoutDays === days && <div className="absolute inset-0 bg-gradient-to-r from-purple-500/10 to-transparent" />}
+                                </button>
+                            ))}
                         </div>
                     </div>
 

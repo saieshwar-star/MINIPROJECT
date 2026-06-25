@@ -1,9 +1,321 @@
 [
-  { "name": "Brisk Walk", "type": "cardio", "equipment": [], "notes": "30 minutes steady", "tags": [], "duration": "30 min" },
-  { "name": "Cycling (stationary)", "type": "cardio", "equipment": ["bike"], "notes": "20-30 minutes", "tags": ["low-impact"], "duration": "25 min" },
-  { "name": "Goblet Squat", "type": "strength", "equipment": ["dumbbells","kettlebell"], "notes": "3 sets x 8-12 reps", "tags": [] , "sets": "3x8-12"},
-  { "name": "Bodyweight Push-up", "type": "strength", "equipment": [], "notes": "3 sets x 8-15", "tags": [], "sets": "3x8-15" },
-  { "name": "Dumbbell Row", "type": "strength", "equipment": ["dumbbells"], "notes": "3 sets x 8-12", "tags": [], "sets": "3x8-12" },
-  { "name": "Heavy Deadlift", "type": "strength", "equipment": ["barbell"], "notes": "4 sets x 4-6", "tags": ["very-heavy","max-effort"], "sets": "4x4-6" },
-  { "name": "Plank", "type": "core", "equipment": [], "notes": "3 sets to failure", "tags": [], "sets": "3 sets" }
+  {
+    "name": "Brisk Walk",
+    "type": "cardio",
+    "split": "cardio",
+    "equipment": [],
+    "notes": "30 minutes steady",
+    "tags": [],
+    "duration": "30 min"
+  },
+  {
+    "name": "Stationary Cycling",
+    "type": "cardio",
+    "split": "cardio",
+    "equipment": [
+      "bike"
+    ],
+    "notes": "20-30 minutes",
+    "tags": [
+      "low-impact"
+    ],
+    "duration": "25 min"
+  },
+  {
+    "name": "Running / Jogging",
+    "type": "cardio",
+    "split": "cardio",
+    "equipment": [],
+    "notes": "20 minutes interval",
+    "tags": [
+      "high-impact"
+    ],
+    "duration": "20 min"
+  },
+  {
+    "name": "Jump Rope",
+    "type": "cardio",
+    "split": "cardio",
+    "equipment": [
+      "rope"
+    ],
+    "notes": "10 minutes high intensity",
+    "tags": [
+      "high-impact"
+    ],
+    "duration": "10 min"
+  },
+  {
+    "name": "Push-ups",
+    "type": "strength",
+    "split": "push",
+    "equipment": [],
+    "notes": "3 sets x 8-15 reps",
+    "tags": [],
+    "sets": "3x12-15"
+  },
+  {
+    "name": "Bench Press",
+    "type": "strength",
+    "split": "push",
+    "equipment": [
+      "barbell",
+      "dumbbells"
+    ],
+    "notes": "3 sets x 8-12 reps",
+    "tags": [],
+    "sets": "3x8-12"
+  },
+  {
+    "name": "Overhead Press",
+    "type": "strength",
+    "split": "push",
+    "equipment": [
+      "barbell",
+      "dumbbells"
+    ],
+    "notes": "3 sets x 8-12 reps",
+    "tags": [],
+    "sets": "3x8-12"
+  },
+  {
+    "name": "Incline Dumbbell Press",
+    "type": "strength",
+    "split": "push",
+    "equipment": [
+      "dumbbells"
+    ],
+    "notes": "3 sets x 10-12 reps",
+    "tags": [],
+    "sets": "3x10-12"
+  },
+  {
+    "name": "Tricep Dips",
+    "type": "strength",
+    "split": "push",
+    "equipment": [
+      "dip station",
+      "chair"
+    ],
+    "notes": "3 sets to failure",
+    "tags": [],
+    "sets": "3xFail"
+  },
+  {
+    "name": "Lateral Raises",
+    "type": "strength",
+    "split": "push",
+    "equipment": [
+      "dumbbells"
+    ],
+    "notes": "3 sets x 12-15 reps",
+    "tags": [],
+    "sets": "3x12-15"
+  },
+  {
+    "name": "Tricep Pushdown",
+    "type": "strength",
+    "split": "push",
+    "equipment": [
+      "cable"
+    ],
+    "notes": "3 sets x 12-15 reps",
+    "tags": [],
+    "sets": "3x12-15"
+  },
+  {
+    "name": "Pull-ups",
+    "type": "strength",
+    "split": "pull",
+    "equipment": [
+      "pull-up bar"
+    ],
+    "notes": "3 sets x max reps",
+    "tags": [],
+    "sets": "3xMax"
+  },
+  {
+    "name": "Dumbbell Row",
+    "type": "strength",
+    "split": "pull",
+    "equipment": [
+      "dumbbells"
+    ],
+    "notes": "3 sets x 8-12 reps each arm",
+    "tags": [],
+    "sets": "3x8-12"
+  },
+  {
+    "name": "Lat Pulldown",
+    "type": "strength",
+    "split": "pull",
+    "equipment": [
+      "cable"
+    ],
+    "notes": "3 sets x 10-12 reps",
+    "tags": [],
+    "sets": "3x10-12"
+  },
+  {
+    "name": "Face Pulls",
+    "type": "strength",
+    "split": "pull",
+    "equipment": [
+      "cable"
+    ],
+    "notes": "3 sets x 15-20 reps",
+    "tags": [],
+    "sets": "3x15-20"
+  },
+  {
+    "name": "Barbell Row",
+    "type": "strength",
+    "split": "pull",
+    "equipment": [
+      "barbell"
+    ],
+    "notes": "3 sets x 8-12 reps",
+    "tags": [
+      "heavy"
+    ],
+    "sets": "3x8-12"
+  },
+  {
+    "name": "Bicep Curls",
+    "type": "strength",
+    "split": "pull",
+    "equipment": [
+      "dumbbells",
+      "barbell"
+    ],
+    "notes": "3 sets x 10-12 reps",
+    "tags": [],
+    "sets": "3x10-12"
+  },
+  {
+    "name": "Hammer Curls",
+    "type": "strength",
+    "split": "pull",
+    "equipment": [
+      "dumbbells"
+    ],
+    "notes": "3 sets x 10-12 reps",
+    "tags": [],
+    "sets": "3x10-12"
+  },
+  {
+    "name": "Squats",
+    "type": "strength",
+    "split": "legs",
+    "equipment": [
+      "barbell",
+      "dumbbells",
+      "bodyweight"
+    ],
+    "notes": "3 sets x 6-12 reps",
+    "tags": [
+      "heavy",
+      "compound"
+    ],
+    "sets": "3x6-12"
+  },
+  {
+    "name": "Deadlift",
+    "type": "strength",
+    "split": "legs",
+    "equipment": [
+      "barbell"
+    ],
+    "notes": "3 sets x 5 reps",
+    "tags": [
+      "heavy",
+      "compound",
+      "max-effort"
+    ],
+    "sets": "3x5"
+  },
+  {
+    "name": "Lunges",
+    "type": "strength",
+    "split": "legs",
+    "equipment": [
+      "dumbbells",
+      "bodyweight"
+    ],
+    "notes": "3 sets x 10 reps each leg",
+    "tags": [],
+    "sets": "3x10 ea"
+  },
+  {
+    "name": "Leg Press",
+    "type": "strength",
+    "split": "legs",
+    "equipment": [
+      "machine"
+    ],
+    "notes": "3 sets x 10-15 reps",
+    "tags": [],
+    "sets": "3x10-15"
+  },
+  {
+    "name": "Leg Extension",
+    "type": "strength",
+    "split": "legs",
+    "equipment": [
+      "machine"
+    ],
+    "notes": "3 sets x 12-15 reps",
+    "tags": [],
+    "sets": "3x12-15"
+  },
+  {
+    "name": "Hamstring Curl",
+    "type": "strength",
+    "split": "legs",
+    "equipment": [
+      "machine"
+    ],
+    "notes": "3 sets x 12-15 reps",
+    "tags": [],
+    "sets": "3x12-15"
+  },
+  {
+    "name": "Calf Raises",
+    "type": "strength",
+    "split": "legs",
+    "equipment": [
+      "dumbbells",
+      "machine"
+    ],
+    "notes": "4 sets x 15-20 reps",
+    "tags": [],
+    "sets": "4x15-20"
+  },
+  {
+    "name": "Plank",
+    "type": "core",
+    "split": "core",
+    "equipment": [],
+    "notes": "3 sets to failure",
+    "tags": [],
+    "sets": "3 sets"
+  },
+  {
+    "name": "Crunches",
+    "type": "core",
+    "split": "core",
+    "equipment": [],
+    "notes": "3 sets x 20 reps",
+    "tags": [],
+    "sets": "3x20"
+  },
+  {
+    "name": "Leg Raises",
+    "type": "core",
+    "split": "core",
+    "equipment": [],
+    "notes": "3 sets x 15 reps",
+    "tags": [],
+    "sets": "3x15"
+  }
 ]

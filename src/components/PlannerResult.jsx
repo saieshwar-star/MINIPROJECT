@@ -73,17 +73,24 @@ export default function PlannerResult({ plan }) {
             <Dumbbell className="w-4 h-4 text-blue-400" /> Workout Routine
           </h4>
           <div className="bg-slate-800/30 rounded-xl border border-slate-700/30 overflow-hidden">
-            <ul className="divide-y divide-slate-700/50">
-              {(plan.workout || []).map((w, i) => (
-                <li key={i} className="p-4 hover:bg-slate-800/50 transition-colors">
-                  <div className="font-medium text-white mb-1">{w.name}</div>
-                  <div className="text-sm text-slate-400 flex justify-between">
-                    <span>{w.sets}</span>
-                    <span className="italic opacity-70 truncate max-w-[50%]">{w.notes}</span>
-                  </div>
-                </li>
-              ))}
-            </ul>
+            {(plan.workout || []).map((dayPlan, i) => (
+              <div key={i} className="border-b border-slate-700/50 last:border-0">
+                <div className="p-3 bg-slate-700/50 text-cyan-400 font-bold text-sm uppercase tracking-wider backdrop-blur-sm sticky top-0">
+                  {dayPlan.day}
+                </div>
+                <ul className="divide-y divide-slate-700/50">
+                  {(dayPlan.exercises || []).map((w, j) => (
+                    <li key={j} className="p-4 hover:bg-slate-800/50 transition-colors">
+                      <div className="font-medium text-white mb-1">{w.name}</div>
+                      <div className="text-sm text-slate-400 flex justify-between">
+                        <span>{w.sets}</span>
+                        <span className="italic opacity-70 truncate max-w-[50%]">{w.notes}</span>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </div>
       </div>

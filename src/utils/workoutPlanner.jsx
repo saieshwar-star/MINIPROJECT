@@ -84,22 +84,49 @@ function filterByDisease(exs, disease) {
   });
 }
 
-export function planWorkout({ disease, equipment = [], focus = "full" } = {}) {
+const SPLITS = {
+  3: ["Push", "Pull", "Legs"],
+  4: ["Push", "Pull", "Legs", "Full Body"],
+  6: ["Push", "Pull", "Legs", "Push", "Pull", "Legs"]
+};
+
+export function planWorkout({ disease, equipment = [], focus = "full", daysCount = 3 } = {}) {
   let pool = filterByDisease(exercises, disease);
 
-  // prefer exercises that match equipment (if any)
+  // Filter pool by equipment availability
   if (equipment && equipment.length > 0) {
-    const withEquip = pool.filter((e) => !e.equipment || e.equipment.length === 0 || e.equipment.some((eq) => equipment.includes(eq)));
+    const withEquip = pool.filter((e) =>
+      !e.equipment || e.equipment.length === 0 || e.equipment.some((eq) => equipment.includes(eq))
+    );
     if (withEquip.length > 0) pool = withEquip;
   }
 
-  // pick up to 6 exercises
-  const shuffled = pool.slice().sort(() => Math.random() - 0.5);
-  const chosen = shuffled.slice(0, Math.min(6, shuffled.length)).map((ex) => ({
-    name: ex.name,
-    sets: ex.type === "cardio" ? ex.duration || "20-30 min" : ex.sets || "3 sets x 8-12 reps",
-    notes: ex.notes || "",
-  }));
+  const schedule = [];
+  const pattern = SPLITS[daysCount] || SPLITS[3];
 
-  return chosen;
+  for (let i = 0; i < daysCount; i++) {
+    const dayType = pattern[i] || "Full Body";
+    let dayExercises = [];
+
+    if (dayType === "Full Body") {
+      // mix of everything
+      dayExercises = pool.slice().sort(() => Math.random() - 0.5).slice(0, 6);
+    } else {
+      // Filter by split type (lowercase comparison)
+      const typePool = pool.filter(e => e.split === dayType.toLowerCase());
+      // Fallback if type pool is empty (e.g. equipment restriction too strict), use general pool
+      const finalPool = typePool.length >= 3 ? typePool : pool;
+      dayExercises = finalPool.slice().sort(() => Math.random() - 0.5).slice(0, 6);
+    }
+
+    const mapped = dayExercises.map((ex) => ({
+      name: ex.name,
+      sets: ex.type === "cardio" ? ex.duration || "20-30 min" : ex.sets || "3 sets x 8-12 reps",
+      notes: ex.notes || "",
+    }));
+
+    schedule.push({ day: `Day ${i + 1} - ${dayType}`, exercises: mapped });
+  }
+
+  return schedule;
 }
